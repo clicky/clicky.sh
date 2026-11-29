@@ -132,6 +132,8 @@ Standard morning
 ![](/iqaluit/nov-26/sun-rise-1.jpg)
 ![](/iqaluit/nov-26/sun-rise.jpg)
 
+<video controls src="/iqaluit/nov-26/water.mp4" title="Title"></video>
+
 Me all wrapped up!
 
 ![](/iqaluit/nov-26/me.jpg)
@@ -208,5 +210,3 @@ My host gave me some Sweetened Arctic Char which was surprisingly good!
 ![](/iqaluit/nov-29/sweet-char.jpg)
 
 ![](/iqaluit/nov-29/window.jpg)
-
-<video controls src="/iqaluit/nov-26/water.mp4" title="Title"></video>
