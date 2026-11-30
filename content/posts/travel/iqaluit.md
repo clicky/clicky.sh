@@ -206,7 +206,22 @@ Today I pondered a lot.
 ![](/iqaluit/nov-29/pondering.jpg)
 
 My host gave me some Sweetened Arctic Char which was surprisingly good!
+The knife-looking item is called an Ulu and is very common up here.
 
 ![](/iqaluit/nov-29/sweet-char.jpg)
 
 ![](/iqaluit/nov-29/window.jpg)
+
+---
+
+## Monday 30th Nov
+
+Today I went dog sledding via ski-doo. The Tundra is so beautiful and so endless.
+
+![](/iqaluit/nov-30/setup.jpg) 
+![](/iqaluit/nov-30/dog-home.jpg) 
+![](/iqaluit/nov-30/dogs-running.jpg) 
+![](/iqaluit/nov-30/dogs.jpg) 
+![](/iqaluit/nov-30/ocean.jpg) 
+![](/iqaluit/nov-30/plane.jpg) 
+![](/iqaluit/nov-30/tundra.jpg)
