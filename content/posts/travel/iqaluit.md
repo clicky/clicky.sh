@@ -225,3 +225,65 @@ Today I went dog sledding via ski-doo. The Tundra is so beautiful and so endless
 ![](/iqaluit/nov-30/ocean.jpg) 
 ![](/iqaluit/nov-30/plane.jpg) 
 ![](/iqaluit/nov-30/tundra.jpg)
+
+---
+
+## Tue 1th December
+
+![](/iqaluit/dec-01/char-club.jpg) 
+
+I cannot get enough of these Char Clubs Sandwiches.
+
+## Wed 2th December
+
+![](/iqaluit/dec-02/black-heart.jpg) 
+
+The only Café in Iqaluit, it's awesome!
+
+## Thurs 3th December
+![](/iqaluit/dec-03/lights.jpg)
+
+This is the Legislature, they had a light show.
+
+## Sat 5th Dec
+![](/iqaluit/dec-05/high-school.jpg)
+
+There was an excellent craft fair at the high school!
+
+## Sun 6th Dec
+
+
+![](/iqaluit/dec-06/booch.jpg) 
+I found a local Kombucha maker!
+
+![](/iqaluit/dec-06/dogs.jpg) 
+
+![](/iqaluit/dec-06/ice-cream.jpg) 
+
+After swimming it seems like its traditional to have ice cream! Iqaluit's answer to DQ.
+
+![](/iqaluit/dec-06/kamik.jpg) 
+![](/iqaluit/dec-06/plane.jpg) 
+![](/iqaluit/dec-06/seal.jpg) 
+![](/iqaluit/dec-06/sunrise-2.jpg) 
+![](/iqaluit/dec-06/sunrise.jpg) 
+
+## Mon 7th Dec
+![](/iqaluit/dec-07/food-store.jpg) 
+
+One of the local grocery stores.
+
+![](/iqaluit/dec-07/paper.jpg) 
+
+## Tue 8th Dec
+![](/iqaluit/dec-08/aurora.jpg) 
+
+## Fri 11th Dec
+![](/iqaluit/dec-11/cookies.jpg) 
+![](/iqaluit/dec-11/sunset.jpg) 
+
+## Sat 12th Dec
+![](/iqaluit/dec-12/bath.jpg)
+
+## Sun 13th Dec
+![](/iqaluit/dec-13/sunset.jpg) 
